@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html>
+<body>
+
+<form onsubmit="return check()">
+  User: <input id="u"><br><br>
+  Email: <input id="e"><br><br>
+  Pass: <input type="password" id="p"><br><br>
+  <input type="submit">
+</form>
+
+<script>
+function check(){
+  if(!u.value) return alert("Enter username"),false;
+  if(!e.value.includes("@")) return alert("Enter valid email"),false;
+  if(p.value.length<6) return alert("Password ≥ 6 chars"),false;
+  alert("Form OK!");
+}
+</script>
+
+</body>
+</html>
